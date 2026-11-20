@@ -4,6 +4,8 @@
 
 *By Bruce Hill*
 
+(But ideas plagiarized from Cory Doctorow)
+
 -----------------------------------
 
 # Operability
