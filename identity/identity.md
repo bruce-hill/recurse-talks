@@ -19,6 +19,8 @@ multifaceted and situational.
 
 -----------------------------------
 
+# A Question
+
 Who are you?
 
 -----------------------------------
@@ -51,7 +53,7 @@ This is also Bruce Hill
 
 # Names
 
-There are 467 people in America named Bruce Hill.
+There are around 467 people in America named Bruce Hill.
 A name does not uniquely identify a person.
 Some of these people may even have the same middle name as me.
 I may also change my name at some point (many people do)
@@ -88,11 +90,11 @@ But none of these are my identity.
 
 # America's Identity Quirks
 
-America has *no* national identity document.
+America has *no* required national identity document.
 
 ![](identity-map.png)
 
-Or at least, not one that most people have.
+(I think this is good in some ways, but that's another talk)
 
 -----------------------------------
 
@@ -325,13 +327,49 @@ Google launched "Google+" that had two core premises:
 
 # Bruce did not Like this
 
-But this is not how humans work!
+This is not how humans work!
 
 It has *never* worked this way.
+
+Facebook originally became popular **because** Facebook was
+a place where college kids could have a social identity that
+was private from the identity they used with their parents
+or when applying for a job.
+
+Facebook began its death spiral when people's parents joined
+the platform and began eavesdropping on the college
+identities of their kids.
+
+A unified identity was the death knell for online authenticity.
+
+-----------------------------------
+
+# Social Development
+
+In the process of social development, people go through
+experimental phases of trying on different identities.
+
+Some identities stick, some are rejected, and the cumulative
+sum of those rejected and embraced identities gives people
+their unique characters.
+
+Before the internet, the messy, cringey process of social
+development was largely only recorded in detail in the
+memory of the person doing the developing. But now, the only
+way to leave behind an identity that you don't embrace is to
+use different names. 
+
+When you assume the pseudonym `EdgeLord_69`, it gives you an
+escape hatch if you ever decide that you don't want to be an
+Edge Lord anymore and you don't want the stuff you said as a
+14 year old to forever define your online presence.
 
 -----------------------------------
 
 # Pseudonyms
+
+A lot of famous people throughout history have used
+different names for different parts of their lives:
 
 |Pseudonym | Legal Name|
 |----------|-----------|
@@ -345,11 +383,9 @@ It has *never* worked this way.
 | George Orwell | Eric Blair |
 | Lady Gaga | Stefani Germanotta |
 | Vladimir Lenin | Vladimir Ulyanov |
-| Lewis Carroll | Charles Dodgson |
 | Marilyn Monroe | Norma Jeane Mortenson |
 | Mark Twain | Samuel Clemens |
 | Publius | Alexander Hamilton, James Madison and John Jay |
-| Richard Bachman | Stephen King |
 | Satoshi Nakamoto | ??? |
 | Silence Dogood | Benjamin Franklin |
 | Josef Stalin | Ioseb Jughashvili |
@@ -357,7 +393,7 @@ It has *never* worked this way.
 
 -----------------------------------
 
-# Pseudonyms
+# Why Pseudonyms
 
 Why do people use pseudonyms?
 
@@ -365,9 +401,11 @@ Why do people use pseudonyms?
 - Insulating private life from public life
 - Collective identities
 - Legal risks
+- Experimentation with different identities
 - Brand differentiation
 - Showmanship (stage names)
-- Titles
+- Compartmentalizing parts of your life
+- Just for funsies
 
 -----------------------------------
 
@@ -377,16 +415,16 @@ I strongly believe that pseudonyms are an important part
 of human society, all the more so in the digital era.
 
 A pseudonym allows you to give a name to a facet of your identity.
-To explore your identity in each of its facets,
-in each social context.
+To explore each facet in different social contexts.
 
-The author "George Orwell" had an accountable, public
-persona that was insulated from his lower-upper-middle class
-socially conservative family. This allowed him to speak more
-honestly as George Orwell than he could as Eric Blair.
+"George Orwell" had an accountable, public pseudonym that
+insulated his socially conservative lower-upper-middle-class
+family from taking flak for his radical socialist views.
+This allowed him to speak more honestly as George Orwell
+than he could as Eric Blair.
 
 As a child, I could speak freely in a Bionicle forum as
-"Toa of Chaos" without putting my legal identity online.
+"Toa of Chaos" without putting my legal name online.
 
 Other people live in communities where it would be actively
 unsafe for them to participate freely in a supportive
@@ -461,7 +499,7 @@ argument.
 
 I think it's bunk for two reasons:
 
-- People behave badly under their real names all the time
+- People behave badly under their legal names all the time
 - People can have social accountability even under a pseudonym
 
 -----------------------------------
@@ -469,7 +507,7 @@ I think it's bunk for two reasons:
 # What Governs Behavior
 
 I think the sleight of hand at play is that the tech overlords
-conflate "anonymity" with "not using your legal name"
+conflate "not using your legal name" with "unaccountability"
 
 In reality, people's behavior is governed by conscience and
 **social accountability**
@@ -477,6 +515,9 @@ In reality, people's behavior is governed by conscience and
 Social accountability comes from having an identity that is
 associated with a community where you will face social
 repercussions for behaving badly.
+
+That **can** come from using your legal name,
+but it doesn't have to.
 
 -----------------------------------
 
@@ -487,7 +528,7 @@ Why do people go to Alcoholics Anonymous?
 It's because they want **social accountability** that is
 not associated with their other social identities.
 
-They want a safe space to talk about addiction and be
+They want a safe place to talk about addiction and be
 accountable to each other, before they're ready to
 talk to their family and friends about their addiction.
 
@@ -501,8 +542,8 @@ There are a great many online communities that are
 predominantly pseudonymous, where people care **a great deal**
 about what others think of them.
 
-Communities like Tumblr or Twitter or fan fiction forums
-often have pseudonymous users who have a very strong
+Communities like Tumblr or Reddit or Twitter or fan fiction
+forums often have pseudonymous users who have a very strong
 reputation in the community.
 
 When people build a good reputation, they fear tainting that
@@ -511,27 +552,59 @@ friends see them kicking a puppy.
 
 -----------------------------------
 
-# Bad Behavior
+# Pseudonymous Bad Behavior
 
-On the flip side of the coin, people using their real names
+People can also behave badly under pseudonyms in ways they
+wouldn't behave if their family and coworkers were watching.
+
+But the fundamental problem here
+is not the decoupling of identities.
+
+The problem is social contexts where people have no social
+accountability (e.g. anonymous online trolls), no reputation
+in the community to lose; or from toxic online communities
+that encourage or reward bad behavior (e.g. incel forums).
+
+-----------------------------------
+
+# Nonymous Bad Behavior
+
+On the flip side of the coin, people using their legal names
 and faces can be absolute assholes.
 
 I don't think that Donald Trump's behavior is moderated by
 the fact that he is acting under his legal name.
 
-People can also behave badly under pseudonyms and fear their
-legal identities being exposed (see: Nazi forums). But the
-fundamental problem here is the existence of toxic communities
-that reward bad behavior, not the decoupling of identities.
+In fact, some trolls like Nick Fuentes or Ann Coulter
+**thrive** on performatively doing bad behavior under
+their legal names for publicity.
 
-People often behave badly when they have a supportive
-community that rewards and encourages bad behavior.
+Mass murderers, too, love the notoriety that gets attached
+to their names. People shoot up schools *hoping* that their
+names and faces will be broadcast on the news.
+
+-----------------------------------
+
+# Drawing a Clean Separation
+
+Okay, so how can we create social situations with the kind
+of social accountability that fosters good behavior?
+
+I think this is a really hard question, but I have a few
+thoughts:
+
+- Encourage repeated interactions with a small number of people
+- Make people recognizable through personalization
+- Moderation with an iron fist (especially for members
+  without a history)
+- Find ways to build value for members who stick around
+- Don't proactively select for nutjobs (exodus communities)
 
 -----------------------------------
 
 # Some Concessions
 
-Okay, but actually, it's pretty useful to have singular
+Okay, but actually, it can be pretty useful to have singular
 identities in some cases:
 
 - Voting (one vote, one person)
@@ -544,7 +617,7 @@ So I'm not saying it's always bad to have a monolithic
 conception of identity.
 
 But do give some consideration to supporting the many
-identities a person has.
+identities every person has.
 
 -----------------------------------
 
